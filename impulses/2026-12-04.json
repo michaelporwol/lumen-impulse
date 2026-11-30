@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "gospelRef": "Matthäus 9,27-31",
+  "gospelRefOriginal": "Matt 9:27-31",
+  "gospelRefs": {
+    "de": "Matthäus 9,27-31",
+    "en": "Matthew 9,27-31",
+    "pl": "Mateusz 9,27-31",
+    "es": "Mateo 9,27-31",
+    "it": "Matteo 9,27-31",
+    "fr": "Matthieu 9,27-31",
+    "pt": "Mateus 9,27-31"
+  },
+  "generatedAt": "2026-11-30T23:25:54.677Z",
+  "gospelTexts": {
+    "de": {
+      "text": "Und als Jesus von dannen weiterging, folgten ihm zwei Blinde, welche schrieen und sprachen: Erbarme dich unser, Sohn Davids! Als er aber in das Haus gekommen war, traten die Blinden zu ihm; und Jesus spricht zu ihnen: Glaubet ihr, daß ich dieses tun kann? Sie sagen zu ihm: Ja, Herr. Dann rührte er ihre Augen an und sprach: Euch geschehe nach eurem Glauben. Und ihre Augen wurden aufgetan; und Jesus bedrohte sie und sprach: Sehet zu, niemand erfahre es! Sie aber gingen aus und machten ihn ruchbar in jenem ganzen Lande.",
+      "reference": "Elberfelder 1871"
+    },
+    "en": {
+      "text": "And when Jesus departed thence, two blind men followed him, crying, and saying, Thou Son of David, have mercy on us. And when he was come into the house, the blind men came to him: and Jesus saith unto them, Believe ye that I am able to do this? They said unto him, Yea, Lord. Then touched he their eyes, saying, According to your faith be it unto you. And their eyes were opened; and Jesus straitly charged them, saying, See that no man know it. But they, when they were departed, spread abroad his fame in all that country.",
+      "reference": "King James Version"
+    },
+    "pl": {
+      "text": "A gdy Jezus odchodził stamtąd, szli za nim dwaj ślepi, wołając i mówiąc: Synu Dawidowy! zmiłuj się nad nami. A gdy on wszedł do domu, przyszli do niego ślepi; i rzekł im Jezus: Wierzycież, iż to mogę uczynić? Rzekli mu: Owszem Panie! Tedy się dotknął oczu ich, mówiąc: Według wiary waszej niechaj się wam stanie. I otworzyły się oczy ich; i przygroził im srodze Jezus, mówiąc: Patrzcież, aby nikt o tem nie wiedział. Lecz oni wyszedłszy, rozsławili go po wszystkiej onej ziemi.",
+      "reference": "Biblia Gdańska 1881"
+    },
+    "es": {
+      "text": "Y pasando Jesús de allí, le siguieron dos ciegos, dando voces y diciendo: Ten misericordia de nosotros, Hijo de David. Y llegado á la casa, vinieron á él los ciegos; y Jesús les dice: ¿Creéis que puedo hacer esto? Ellos dicen: Sí, Señor. Entonces tocó los ojos de ellos, diciendo: Conforme á vuestra fe os sea hecho. Y los ojos de ellos fueron abiertos. Y Jesús les encargó rigurosamente, diciendo: Mirad que nadie lo sepa. Mas ellos salidos, divulgaron su fama por toda aquella tierra.",
+      "reference": "Reina-Valera 1909"
+    },
+    "it": {
+      "text": "Come Gesù partiva di là, due ciechi lo seguirono, gridando e dicendo: Abbi pietà di noi, o Figliuol di Davide! E quand’egli fu entrato nella casa, que’ ciechi si accostarono a lui. E Gesù disse loro: Credete voi ch’io possa far questo? Essi gli risposero: Sì, o Signore. Allora toccò loro gli occhi, dicendo: Siavi fatto secondo la vostra fede. E gli occhi loro furono aperti. E Gesù fece loro un severo divieto, dicendo: Guardate che niuno lo sappia. Ma quelli, usciti fuori, sparsero la fama di lui per tutto quel paese.",
+      "reference": "Riveduta 1927"
+    },
+    "fr": {
+      "text": "Comme Jésus poursuivait sa route, deux aveugles se mirent à le suivre, en disant à haute voix: \" Fils de David, ayez pitié de nous. \" Lorsqu'il fut entré dans la maison, les aveugles s'approchèrent de lui, et Jésus leur dit: \" Croyez-vous que je puisse faire cela? \" Ils lui dirent: \" Oui, Seigneur. \" Alors il toucha leurs yeux en disant: \" Qu'il vous soit fait selon votre foi. \" Aussitôt leurs yeux furent ouverts, et Jésus leur dit d'un ton sévère: \" Prenez garde que personne ne le sache. \" Mais, s'en étant allés, ils publièrent ses louanges dans tout le pays.",
+      "reference": "Augustin Crampon 1923"
+    },
+    "pt": {
+      "text": "Passando Jesus dali, dois cegos o seguiram, clamando e dizendo: “Tem misericórdia de nós, Filho de Davi!” Quando ele entrou em casa, os cegos se aproximaram dele. Jesus lhes perguntou: “Vocês creem que eu sou capaz de fazer isso?” Eles lhe responderam: “Sim, Senhor.” Então ele tocou os olhos deles, dizendo: “Que lhes seja feito conforme a fé de vocês.” E os olhos deles se abriram. Jesus os advertiu severamente, dizendo: “Cuidem para que ninguém saiba disso.” Mas eles saíram e espalharam a notícia a respeito dele por toda aquela região.",
+      "reference": "Bíblia Portuguesa Mundial"
+    }
+  }
+}
