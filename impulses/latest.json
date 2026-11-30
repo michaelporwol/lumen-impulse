@@ -1,44 +1,44 @@
 {
-  "date": "2026-11-29",
-  "gospelRef": "Markus 13,33-37",
-  "gospelRefOriginal": "Mark 13:33-37",
+  "date": "2026-11-30",
+  "gospelRef": "Matthäus 4,18-22",
+  "gospelRefOriginal": "Matt 4:18-22",
   "gospelRefs": {
-    "de": "Markus 13,33-37",
-    "en": "Mark 13,33-37",
-    "pl": "Marek 13,33-37",
-    "es": "Marcos 13,33-37",
-    "it": "Marco 13,33-37",
-    "fr": "Marc 13,33-37",
-    "pt": "Marcos 13,33-37"
+    "de": "Matthäus 4,18-22",
+    "en": "Matthew 4,18-22",
+    "pl": "Mateusz 4,18-22",
+    "es": "Mateo 4,18-22",
+    "it": "Matteo 4,18-22",
+    "fr": "Matthieu 4,18-22",
+    "pt": "Mateus 4,18-22"
   },
-  "generatedAt": "2026-11-26T00:40:33.138Z",
+  "generatedAt": "2026-11-27T00:48:45.815Z",
   "gospelTexts": {
     "de": {
-      "text": "Sehet zu, wachet und betet; denn ihr wisset nicht, wann die Zeit ist. Gleichwie ein Mensch, der außer Landes reiste, sein Haus verließ und seinen Knechten die Gewalt gab und einem jeden sein Werk, und dem Türhüter einschärfte, daß er wache. So wachet nun, denn ihr wisset nicht, wann der Herr des Hauses kommt, des Abends, oder um Mitternacht, oder um den Hahnenschrei, oder frühmorgens; damit er nicht, plötzlich kommend, euch schlafend finde. Was ich aber euch sage, sage ich allen: Wachet!",
+      "text": "Als er aber am See von Galiläa wandelte, sah er zwei Brüder: Simon, genannt Petrus, und Andreas, seinen Bruder, die ein Netz in den See warfen, denn sie waren Fischer. Und er spricht zu ihnen: Kommet mir nach, und ich werde euch zu Menschenfischern machen. Sie aber verließen alsbald die Netze und folgten ihm nach. Und von dannen weitergehend, sah er zwei andere Brüder: Jakobus, den Sohn des Zebedäus, und Johannes, seinen Bruder, im Schiffe mit ihrem Vater Zebedäus, wie sie ihre Netze ausbesserten; und er rief sie. Sie aber verließen alsbald das Schiff und ihren Vater und folgten ihm nach.",
       "reference": "Elberfelder 1871"
     },
     "en": {
-      "text": "Take ye heed, watch and pray: for ye know not when the time is. For the Son of man is as a man taking a far journey, who left his house, and gave authority to his servants, and to every man his work, and commanded the porter to watch. Watch ye therefore: for ye know not when the master of the house cometh, at even, or at midnight, or at the cockcrowing, or in the morning: Lest coming suddenly he find you sleeping. And what I say unto you I say unto all, Watch.",
+      "text": "And Jesus, walking by the sea of Galilee, saw two brethren, Simon called Peter, and Andrew his brother, casting a net into the sea: for they were fishers. And he saith unto them, Follow me, and I will make you fishers of men. And they straightway left their nets, and followed him. And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, mending their nets; and he called them. And they immediately left the ship and their father, and followed him.",
       "reference": "King James Version"
     },
     "pl": {
-      "text": "Patrzcież, czujcie, a módlcie się; bo nie wiecie, kiedy ten czas będzie. Jako człowiek, który precz odjeżdżając, zostawił dom swój, i rozdał urzędy sługom swoim, i każdemu robotę jego, i wrotnemu przykazał, aby czuł. Czujcież tedy; (bo nie wiecie, kiedy Pan domu onego przyjdzie, z wieczorali, czyli o północy, czyli gdy kury pieją, czyli rano.) By snać niespodzianie przyszedłszy, nie znalazł was śpiącymi. A co wam mówię, wszystkimci mówię: Czujcie.",
+      "text": "A gdy Jezus chodził nad morzem Galilejskiem, ujrzał dwóch braci: Szymona, którego zowią Piotrem, i Andrzeja, brata jego, którzy zapuszczali sieć w morze; albowiem byli rybitwy. I rzekł im: Pójdźcie za mną, a uczynię was rybitwami ludzi. A oni zaraz opuściwszy sieci, szli za nim. A postąpiwszy stamtąd, ujrzał drugich dwóch braci, Jakóba, syna Zebedeuszowego, i Jana, brata jego, w łodzi z Zebedeuszem, ojcem ich, poprawiających sieci swoje, i wezwał ich. A oni wnetże opuściwszy łódź i ojca swego, poszli za nim.",
       "reference": "Biblia Gdańska 1881"
     },
     "es": {
-      "text": "Mirad, velad y orad: porque no sabéis cuándo será el tiempo. Como el hombre que partiéndose lejos, dejó su casa, y dió facultad á sus siervos, y á cada uno su obra, y al portero mandó que velase: Velad pues, porque no sabéis cuándo el señor de la casa vendrá; si á la tarde, ó á la media noche, ó al canto del gallo, ó á la mañana; Porque cuando viniere de repente, no os halle durmiendo. Y las cosas que á vosotros digo, á todos las digo: Velad.",
+      "text": "Y andando Jesús junto á la mar de Galilea, vió á dos hermanos, Simón, que es llamado Pedro, y Andrés su hermano, que echaban la red en la mar; porque eran pescadores. Y díceles: Venid en pos de mí, y os haré pescadores de hombres. Ellos entonces, dejando luego las redes, le siguieron. Y pasando de allí vió otros dos hermanos, Jacobo, hijo de Zebedeo, y Juan su hermano, en el barco con Zebedeo, su padre, que remendaban sus redes; y los llamó. Y ellos, dejando luego el barco y á su padre, le siguieron.",
       "reference": "Reina-Valera 1909"
     },
     "it": {
-      "text": "State in guardia, vegliate, poiché non sapete quando sarà quel tempo. Egli è come se un uomo, andando in un viaggio, lasciasse la sua casa e ne desse la potestà ai suoi servitori, a ciascuno il compito suo, e al portinaio comandasse di vegliare. Vegliate dunque perché non sapete quando viene il padron di casa: se a sera, a mezzanotte, o al cantar del gallo la mattina; che talora, venendo egli all’improvviso, non vi trovi addormentati. Ora, quel che dico a voi, lo dico a tutti: Vegliate.",
+      "text": "Or passeggiando lungo il mare della Galilea, egli vide due fratelli, Simone detto Pietro, e Andrea suo fratello, i quali gettavano la rete in mare; poiché erano pescatori. E disse loro: Venite dietro a me, e vi farò pescatori d’uomini. Ed essi, lasciate prontamente le reti, lo seguirono. E passato più oltre, vide due altri fratelli, Giacomo di Zebedeo e Giovanni, suo fratello, i quali nella barca, con Zebedeo loro padre, rassettavano le reti; e li chiamò. Ed essi, lasciata subito la barca e il padre loro, lo seguirono.",
       "reference": "Riveduta 1927"
     },
     "fr": {
-      "text": "Prenez garde, veillez et priez; car vous ne savez pas quand ce sera le moment. C'est ainsi qu'un homme, ayant laissé sa maison pour aller en voyage, après avoir remis l'autorité à ses serviteurs et assigné à chacun sa tâche, commande au portier de veiller. Veillez donc, car vous ne savez pas quand viendra le maître de la maison, le soir, ou au milieu de la nuit, ou au chant du coq, ou le matin; de peur que, survenant tout à coup, il ne vous trouve endormis. Ce que je vous dis, je le dis à tous: Veillez! \"",
+      "text": "Comme il marchait le long de la mer de Galilée, Jésus vit deux frères, Simon, appelé Pierre, et André son frère, qui jetaient leur filet dans la mer; car ils étaient pêcheurs. Et il leur dit: \" Suivez-moi, et je vous ferai pêcheurs d'hommes. \" Eux aussitôt, laissant leurs filets, le suivirent. S'avançant plus loin, il vit deux autres frères, Jacques, fils de Zébédée, et Jean son frère, dans une barque, avec leur père Zébédée, réparant leurs filets, et il les appela. Eux aussi, laissant à l'heure même leur barque et leur père, le suivirent.",
       "reference": "Augustin Crampon 1923"
     },
     "pt": {
-      "text": "Fiquem atentos, vigiem e orem; pois vocês não sabem quando chegará o tempo. “É como um homem que, viajando para outro país, deixa a sua casa e dá autoridade aos seus servos, e a cada um a sua tarefa, e também ordena ao porteiro que vigie. Vigiem, portanto, pois vocês não sabem quando o senhor da casa virá — se à tarde, ou à meia-noite, ou ao cantar do galo, ou pela manhã; para que ele não chegue de repente e os encontre dormindo. O que lhes digo, digo a todos: Vigiem!”",
+      "text": "Andando à beira do mar da Galileia, ele viu dois irmãos: Simão, chamado Pedro, e André, seu irmão, lançando uma rede ao mar; pois eram pescadores. Ele lhes disse: “Sigam-me, e eu farei de vocês pescadores de homens.” Eles imediatamente deixaram suas redes e o seguiram. Indo mais adiante, viu outros dois irmãos: Tiago, filho de Zebedeu, e João, seu irmão. Eles estavam no barco com seu pai, Zebedeu, consertando as redes. Ele os chamou. Eles imediatamente deixaram o barco e o pai, e o seguiram.",
       "reference": "Bíblia Portuguesa Mundial"
     }
   }
