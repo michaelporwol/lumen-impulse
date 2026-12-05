@@ -64,18 +64,20 @@ function loadLocalBible(lang) {
 function localBibleText(lang, bookNumber, chapter, ranges) {
   const bibel = loadLocalBible(lang);
   if (!bibel) return null;
-  const kapitel = bibel.books?.[String(bookNumber)]?.[String(chapter)];
-  if (!kapitel) {
-    console.warn(`  ⚠️ [${lang}] Buch ${bookNumber} Kapitel ${chapter} fehlt in der lokalen Bibel`);
-    return null;
-  }
   const teile = [];
   const fehlend = [];
   for (const r of ranges) {
-    for (let v = r.verseStart; v <= r.verseEnd; v++) {
+    const kapitel = bibel.books?.[String(bookNumber)]?.[String(r.chapter)];
+    if (!kapitel) {
+      console.warn(`  ⚠️ [${lang}] Buch ${bookNumber} Kapitel ${r.chapter} fehlt in der lokalen Bibel`);
+      return null;
+    }
+    const letzter = Math.max(...Object.keys(kapitel).map(Number).filter(Number.isFinite));
+    const bis = r.verseEnd === Infinity ? letzter : r.verseEnd;
+    for (let v = r.verseStart; v <= bis; v++) {
       const vers = kapitel[String(v)];
       if (vers && vers.trim()) teile.push(vers);
-      else fehlend.push(v);
+      else fehlend.push(`${r.chapter},${v}`);
     }
   }
   // Nicht stumm kuerzen: Crampon 1923 zaehlt in vier Kapiteln anders als die
@@ -83,7 +85,7 @@ function localBibleText(lang, bookNumber, chapter, ranges) {
   // Vers davor). Inhaltlich fehlt nichts, aber wenn hier etwas ANDERES fehlt,
   // soll es im Protokoll stehen statt unbemerkt zu verschwinden.
   if (fehlend.length) {
-    console.warn(`  ⚠️ [${lang}] Verse ohne Text: ${chapter},${fehlend.join('.')} `
+    console.warn(`  ⚠️ [${lang}] Verse ohne Text: ${fehlend.join(' · ')} `
       + `(bei Crampon bekannte Zaehlungsverschiebung, sonst pruefen)`);
   }
   if (!teile.length) return null;
@@ -319,15 +321,22 @@ const BOOK_TO_NUMBER = {
 };
 
 /**
- * Parse a USCCB-style reference like "Mark 8:11-13", "1 John 3:1-2",
- * or multi-range "Matthew 6:1-6, 16-18" into a result with verse ranges.
- * Returns { bookNumber, chapter, ranges: [{ verseStart, verseEnd }] }
- * Also sets verseStart/verseEnd spanning the full range for backwards compat.
+ * Parse a gospel reference into verse segments, each with its own chapter.
+ *
+ * Formats seen in practice (gemessen ueber alle impulses/*.json, 05.12.2026):
+ *  - USCCB:      "Matthew 6:1-6, 16-18"        (", " trennt Abschnitte)
+ *  - Evangelizo: "Matt 9:35-38.10,1.6-8"       ("." trennt, "C,V" wechselt das Kapitel)
+ *  - Passion:    "John 18:1—19:42"             (Bereich ueber die Kapitelgrenze)
+ * Bis 05.12.2026 wurde alles als EIN Kapitel gelesen: aus Mt 9,35-38.10,1.6-8
+ * wurden Mt 9,1.6-8.10.35-38 (Hinweis Hoerer Michael Wolf). Darum traegt jetzt
+ * jeder Abschnitt sein Kapitel, und die Reihenfolge der Angabe bleibt erhalten.
+ *
+ * Returns { bookNumber, chapter, ranges: [{ chapter, verseStart, verseEnd }] }
+ * (chapter = erstes Kapitel; verseEnd = Infinity heisst "bis Kapitelende").
  */
 function parseReference(reference) {
-  const normalized = reference.replace(/\s+/g, ' ').trim();
+  const normalized = reference.replace(/\s+/g, ' ').replace(/[–—]/g, '-').trim();
 
-  // Match: optional number prefix, book name, chapter:verses (including multi-range like "6:1-6, 16-18")
   const match = normalized.match(/^([1-3]?\s?[A-Za-z]+(?:\s+of\s+[A-Za-z]+)?)\s+(\d+):(.+)$/);
   if (!match) {
     console.warn(`  ⚠️ Could not parse reference: "${reference}"`);
@@ -335,8 +344,8 @@ function parseReference(reference) {
   }
 
   const bookRaw = match[1].trim().toLowerCase();
-  const chapter = parseInt(match[2], 10);
-  const versePart = match[3].trim();
+  const firstChapter = parseInt(match[2], 10);
+  const versePart = match[3].trim().replace(/\.\s*$/, '');
 
   const bookNumber = BOOK_TO_NUMBER[bookRaw];
   if (!bookNumber) {
@@ -344,15 +353,36 @@ function parseReference(reference) {
     return null;
   }
 
-  // Parse verse ranges: "1-6, 16-18" or "1-6.16-18" → [{1,6}, {16,18}]
-  // Separators: comma, semicolon, AND period (European citation style, e.g. "Matt 6:1-6.16-18")
+  const SEG = /^(?:(\d+)[,:])?(\d+)[a-z]?(?:\s*-\s*(?:(\d+)[,:])?(\d+)[a-z]?)?$/;
   const ranges = [];
-  for (const segment of versePart.split(/[,;.]\s*/)) {
-    const rangeMatch = segment.trim().match(/^(\d+)[a-z]?(?:\s*[-–]\s*(\d+)[a-z]?)?$/);
-    if (rangeMatch) {
-      const start = parseInt(rangeMatch[1], 10);
-      const end = rangeMatch[2] ? parseInt(rangeMatch[2], 10) : start;
-      ranges.push({ verseStart: start, verseEnd: end });
+  let chapter = firstChapter;
+  const addSegment = (seg) => {
+    const m = seg.trim().match(SEG);
+    if (!m) return false;
+    if (m[1]) chapter = parseInt(m[1], 10);
+    const start = parseInt(m[2], 10);
+    if (m[3]) {
+      const endChapter = parseInt(m[3], 10);
+      if (endChapter <= chapter) return false;
+      ranges.push({ chapter, verseStart: start, verseEnd: Infinity });
+      for (let c = chapter + 1; c < endChapter; c++) ranges.push({ chapter: c, verseStart: 1, verseEnd: Infinity });
+      chapter = endChapter;
+      ranges.push({ chapter, verseStart: 1, verseEnd: parseInt(m[4], 10) });
+    } else {
+      const end = m[4] ? parseInt(m[4], 10) : start;
+      ranges.push({ chapter, verseStart: start, verseEnd: end });
+    }
+    return true;
+  };
+
+  // "." und ";" trennen immer; "," nur mit Leerzeichen danach (ohne = Kapitel,Vers)
+  for (const segment of versePart.split(/\s*[;.]\s*|,\s+/)) {
+    if (!segment.trim()) continue;
+    if (addSegment(segment)) continue;
+    // Notnagel fuer "1-6,16-18" ohne Leerzeichen: Komma als Abschnittstrenner
+    if (!segment.split(',').every(addSegment)) {
+      console.warn(`  ⚠️ Could not parse verse segment "${segment}" in "${reference}"`);
+      return null;
     }
   }
 
@@ -361,13 +391,13 @@ function parseReference(reference) {
     return null;
   }
 
-  return {
-    bookNumber,
-    chapter,
-    verseStart: ranges[0].verseStart,
-    verseEnd: ranges[ranges.length - 1].verseEnd,
-    ranges,
-  };
+  return { bookNumber, chapter: firstChapter, ranges };
+}
+
+function formatRanges(ranges) {
+  return ranges
+    .map(r => `${r.chapter},${r.verseStart}${r.verseEnd === r.verseStart ? '' : '-' + (r.verseEnd === Infinity ? 'Ende' : r.verseEnd)}`)
+    .join(' · ');
 }
 
 /**
@@ -424,26 +454,28 @@ async function fetchBibleTextMultiRange(translation, bookNumber, chapter, ranges
   const timeout = setTimeout(() => controller.abort(), API_TIMEOUT_MS);
 
   try {
-    const url = `${BOLLS_API_BASE}/get-text/${translation}/${bookNumber}/${chapter}/`;
-    const rangeStr = ranges.map(r => `${r.verseStart}-${r.verseEnd}`).join(', ');
-    console.log(`  📖 Fetching Bolls.life [${lang}]: ${translation} book=${bookNumber} ch=${chapter} v${rangeStr}...`);
+    console.log(`  📖 Fetching Bolls.life [${lang}]: ${translation} book=${bookNumber} ${formatRanges(ranges)}...`);
 
-    const resp = await fetch(url, { signal: controller.signal });
-    if (!resp.ok) {
-      const body = await resp.text().catch(() => '');
-      console.warn(`  ⚠️ Bolls.life [${lang}] ${resp.status}: ${body.substring(0, 200)}`);
-      return null;
+    // Jedes Kapitel einmal holen, dann die Abschnitte IN DER REIHENFOLGE der Angabe zusammensetzen
+    const kapitel = {};
+    for (const c of [...new Set(ranges.map(r => r.chapter))]) {
+      const url = `${BOLLS_API_BASE}/get-text/${translation}/${bookNumber}/${c}/`;
+      const resp = await fetch(url, { signal: controller.signal });
+      if (!resp.ok) {
+        const body = await resp.text().catch(() => '');
+        console.warn(`  ⚠️ Bolls.life [${lang}] ch=${c} ${resp.status}: ${body.substring(0, 200)}`);
+        return null;
+      }
+      const verses = await resp.json();
+      if (!Array.isArray(verses) || verses.length === 0) {
+        console.warn(`  ⚠️ Bolls.life [${lang}] ch=${c}: No verses returned`);
+        return null;
+      }
+      kapitel[c] = verses;
     }
 
-    const verses = await resp.json();
-    if (!Array.isArray(verses) || verses.length === 0) {
-      console.warn(`  ⚠️ Bolls.life [${lang}]: No verses returned`);
-      return null;
-    }
-
-    // Filter to all requested verse ranges
-    const filtered = verses.filter((v) =>
-      ranges.some(r => v.verse >= r.verseStart && v.verse <= r.verseEnd)
+    const filtered = ranges.flatMap(r =>
+      kapitel[r.chapter].filter(v => v.verse >= r.verseStart && v.verse <= r.verseEnd)
     );
     if (filtered.length === 0) {
       console.warn(`  ⚠️ Bolls.life [${lang}]: No verses in requested ranges`);
@@ -481,8 +513,7 @@ async function fetchAllBibleTexts(reference) {
   }
 
   const { bookNumber, chapter, ranges } = parsed;
-  const rangeStr = ranges.map(r => `${r.verseStart}-${r.verseEnd}`).join(', ');
-  console.log(`\n📖 Fetching Bible text: book=${bookNumber} ch=${chapter} v${rangeStr}\n`);
+  console.log(`\n📖 Fetching Bible text: book=${bookNumber} ${formatRanges(ranges)}\n`);
 
   const results = {};
   for (const lang of LANGUAGES) {
