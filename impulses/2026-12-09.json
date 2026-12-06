@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "gospelRef": "Matthäus 11,28-30",
+  "gospelRefOriginal": "Matt 11:28-30",
+  "gospelRefs": {
+    "de": "Matthäus 11,28-30",
+    "en": "Matthew 11,28-30",
+    "pl": "Mateusz 11,28-30",
+    "es": "Mateo 11,28-30",
+    "it": "Matteo 11,28-30",
+    "fr": "Matthieu 11,28-30",
+    "pt": "Mateus 11,28-30"
+  },
+  "generatedAt": "2026-12-06T03:40:37.598Z",
+  "gospelTexts": {
+    "de": {
+      "text": "Kommet her zu mir, alle ihr Mühseligen und Beladenen, und ich werde euch Ruhe geben. Nehmet auf euch mein Joch und lernet von mir, denn ich bin sanftmütig und von Herzen demütig, und ihr werdet Ruhe finden für eure Seelen; denn mein Joch ist sanft, und meine Last ist leicht.",
+      "reference": "Elberfelder 1871"
+    },
+    "en": {
+      "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.",
+      "reference": "King James Version"
+    },
+    "pl": {
+      "text": "Pójdźcie do mnie wszyscy, którzyście spracowani i obciążeni, a Ja wam sprawię odpocznienie; Weźmijcie jarzmo moje na się, a uczcie się ode mnie, żem Ja cichy i pokornego serca; a znajdziecie odpocznienie duszom waszym; Albowiem jarzmo moje wdzięczne jest, a brzemię moje lekkie jest.",
+      "reference": "Biblia Gdańska 1881"
+    },
+    "es": {
+      "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar. Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas. Porque mi yugo es fácil, y ligera mi carga.",
+      "reference": "Reina-Valera 1909"
+    },
+    "it": {
+      "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo. Prendete su voi il mio giogo ed imparate da me, perch’io son mansueto ed umile di cuore; e voi troverete riposo alle anime vostre; poiché il mio giogo è dolce e il mio carico è leggero.",
+      "reference": "Riveduta 1927"
+    },
+    "fr": {
+      "text": "Venez à moi, vous tous qui êtes fatigués et ployez sous le fardeau, et je vous soulagerai. Prenez sur vous mon joug, et recevez mes leçons, car je suis doux et humble de cœur; et vous trouverez le repos de vos âmes. Car mon joug est doux et mon fardeau léger. \"",
+      "reference": "Augustin Crampon 1923"
+    },
+    "pt": {
+      "text": "“Venham a mim, todos vocês que estão cansados e sobrecarregados, e eu lhes darei descanso. Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de coração; e vocês encontrarão descanso para as suas almas. Pois o meu jugo é suave e o meu fardo é leve.”",
+      "reference": "Bíblia Portuguesa Mundial"
+    }
+  }
+}
