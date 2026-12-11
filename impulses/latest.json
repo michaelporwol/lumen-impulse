@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-10",
-  "gospelRef": "Matthäus 11,11-15",
-  "gospelRefOriginal": "Matt 11:11-15",
+  "date": "2026-12-11",
+  "gospelRef": "Matthäus 11,16-19",
+  "gospelRefOriginal": "Matt 11:16-19",
   "gospelRefs": {
-    "de": "Matthäus 11,11-15",
-    "en": "Matthew 11,11-15",
-    "pl": "Mateusz 11,11-15",
-    "es": "Mateo 11,11-15",
-    "it": "Matteo 11,11-15",
-    "fr": "Matthieu 11,11-15",
-    "pt": "Mateus 11,11-15"
+    "de": "Matthäus 11,16-19",
+    "en": "Matthew 11,16-19",
+    "pl": "Mateusz 11,16-19",
+    "es": "Mateo 11,16-19",
+    "it": "Matteo 11,16-19",
+    "fr": "Matthieu 11,16-19",
+    "pt": "Mateus 11,16-19"
   },
-  "generatedAt": "2026-12-07T03:58:57.755Z",
+  "generatedAt": "2026-12-07T23:50:46.678Z",
   "gospelTexts": {
     "de": {
-      "text": "Wahrlich, ich sage euch, unter den von Weibern Geborenen ist kein Größerer aufgestanden als Johannes der Täufer; der Kleinste aber im Reiche der Himmel ist größer als er. Aber von den Tagen Johannes des Täufers an bis jetzt wird dem Reiche der Himmel Gewalt angetan, und Gewalttuende reißen es an sich. Denn alle Propheten und das Gesetz haben geweissagt bis auf Johannes. Und wenn ihr es annehmen wollt, er ist Elias, der kommen soll. Wer Ohren hat zu hören, der höre!",
+      "text": "Wem aber soll ich dieses Geschlecht vergleichen? Es ist Kindern gleich, die auf den Märkten sitzen und ihren Gespielen zurufen und sagen: Wir haben euch gepfiffen, und ihr habt nicht getanzt; wir haben euch Klagelieder gesungen, und ihr habt nicht gewehklagt. Denn Johannes ist gekommen, der weder aß noch trank, und sie sagen: Er hat einen Dämon. Der Sohn des Menschen ist gekommen, der da ißt und trinkt, und sie sagen: Siehe, ein Fresser und Weinsäufer, ein Freund der Zöllner und Sünder; -und die Weisheit ist gerechtfertigt worden von ihren Kindern.",
       "reference": "Elberfelder 1871"
     },
     "en": {
-      "text": "Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he. And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force. For all the prophets and the law prophesied until John. And if ye will receive it, this is Elias, which was for to come. He that hath ears to hear, let him hear.",
+      "text": "But whereunto shall I liken this generation? It is like unto children sitting in the markets, and calling unto their fellows, And saying, We have piped unto you, and ye have not danced; we have mourned unto you, and ye have not lamented. For John came neither eating nor drinking, and they say, He hath a devil. The Son of man came eating and drinking, and they say, Behold a man gluttonous, and a winebibber, a friend of publicans and sinners. But wisdom is justified of her children.",
       "reference": "King James Version"
     },
     "pl": {
-      "text": "Zaprawdę powiadam wam: Nie powstał z tych, którzy się z niewiast rodzą, większy nad Jana Chrzciciela; ale który jest najmniejszym w królestwie niebieskiem, większy jest, niżeli on. A ode dni Jana Chrzciciela aż dotąd królestwo niebieskie gwałt cierpi, a gwałtownicy porywają je. Bo wszyscy prorocy i zakon aż do Jana prorokowali. A jeźli chcecie przyjąć, onci jest Elijasz, który miał przyjść. Kto ma uszy ku słuchaniu, niechaj słucha.",
+      "text": "Ale komuż przypodobam ten naród? podobny jest dziatkom, które siedzą na rynkach, i wołają na towarzysze swoje, I mówią: Grałyśmy wam na piszczałce, a nie tańcowałyście; śpiewałyśmy pieśni żałobne, a nie płakałyście. Albowiem przyszedł Jan ani jedząc ani pijąc, a mówią: Iż dyjabelstwo ma. Przyszedł Syn człowieczy jedząc i pijąc, a mówią: Oto człowiek obżerca i pijanica wina, przyjaciel celników i grzeszników; i usprawiedliwiona jest mądrość od synów swoich.",
       "reference": "Biblia Gdańska 1881"
     },
     "es": {
-      "text": "De cierto os digo, que no se levantó entre los que nacen de mujeres otro mayor que Juan el Bautista; mas el que es muy más pequeño en el reino de los cielos, mayor es que él. Desde los días de Juan el Bautista hasta ahora, al reino de los cielos se hace fuerza, y los valientes lo arrebatan. Porque todos los profetas y la ley hasta Juan profetizaron. Y si queréis recibir, él es aquel Elías que había de venir. El que tiene oídos para oir, oiga.",
+      "text": "Mas ¿á quién compararé esta generación? Es semejante á los muchachos que se sientan en las plazas, y dan voces á sus compañeros, Y dicen: Os tañimos flauta, y no bailasteis; os endechamos, y no lamentasteis. Porque vino Juan, que ni comía ni bebía, y dicen: Demonio tiene. Vino el Hijo del hombre, que come y bebe, y dicen: He aquí un hombre comilón, y bebedor de vino, amigo de publicanos y de pecadores. Mas la sabiduría es justificada por sus hijos.",
       "reference": "Reina-Valera 1909"
     },
     "it": {
-      "text": "In verità io vi dico, che fra i nati di donna non è sorto alcuno maggiore di Giovanni Battista; però, il minimo nel regno dei cieli è maggiore di lui. Or dai giorni di Giovanni Battista fino ad ora, il regno de’ cieli è preso a forza ed i violenti se ne impadroniscono. Poiché tutti i profeti e la legge hanno profetato fino a Giovanni. E se lo volete accettare, egli è l’Elia che dovea venire. Chi ha orecchi oda. Ma a chi assomiglierò io questa generazione?",
+      "text": "Ella è simile ai fanciulli seduti nelle piazze che gridano ai loro compagni e dicono: Vi abbiam sonato il flauto, e voi non avete ballato; abbiam cantato de’ lamenti, e voi non avete fatto cordoglio. Difatti è venuto Giovanni non mangiando né bevendo, e dicono: Ha un demonio! E’ venuto il Figliuol dell’uomo mangiando e bevendo, e dicono: Ecco un mangiatore ed un beone, un amico dei pubblicani e de’ peccatori! Ma la sapienza è stata giustificata dalle opere sue.",
       "reference": "Riveduta 1927"
     },
     "fr": {
-      "text": "En vérité, je vous le dis, parmi les enfants des femmes, il n'en a point paru de plus grand que Jean-Baptiste; toutefois le plus petit dans le royaume des cieux est plus grand que lui. Depuis les jours de Jean-Baptiste jusqu'à présent, le royaume des cieux est emporté de force, et les violents s'en emparent. Car tous les Prophètes et la Loi ont prophétisé jusqu'à Jean. Et si vous voulez le comprendre, lui-même est Elie qui doit venir. Que celui qui a des oreilles entende! \"",
+      "text": "\" A qui comparerai-je cette génération? Elle ressemble à des enfants assis dans la place publique, et qui crient à leurs compagnons: Nous avons joué de la flûte, et vous n'avez point dansé; nous avons chanté une lamentation, et vous n'avez point frappé votre poitrine. Jean est venu ne mangeant ni ne buvant, et ils disent: Il est possédé du démon; le Fils de l'homme est venu mangeant et buvant, et ils disent: C'est un homme de bonne chère et un buveur de vin, un ami des publicains et des gens de mauvaise vie. Mais la Sagesse a été justifiée par ses enfants. \"",
       "reference": "Augustin Crampon 1923"
     },
     "pt": {
-      "text": "Em verdade lhes digo: entre os nascidos de mulher não surgiu ninguém maior do que João Batista; no entanto, o menor no Reino dos Céus é maior do que ele. Desde os dias de João Batista até agora, o Reino dos Céus sofre violência, e os violentos o tomam à força. Pois todos os profetas e a lei profetizaram até João. E, se vocês estiverem dispostos a aceitar, ele é o Elias que estava para vir. Aquele que tem ouvidos para ouvir, ouça.",
+      "text": "“Mas a que compararei esta geração? É semelhante a crianças sentadas nas praças, que gritam para os seus companheiros e dizem: 'Nós lhes tocamos flauta, e vocês não dançaram. Nós entoamos lamentos, e vocês não choraram.' Pois João veio, não comendo nem bebendo, e dizem: 'Ele tem demônio.' O Filho do Homem veio comendo e bebendo, e dizem: 'Vejam, um comilão e beberrão, amigo de cobradores de impostos e pecadores!' Mas a sabedoria é justificada por seus filhos.”",
       "reference": "Bíblia Portuguesa Mundial"
     }
   }
