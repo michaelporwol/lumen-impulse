@@ -63,7 +63,11 @@ jobs:
             # Nur überspringen, wenn die Datei existiert UND gültige gospelTexts hat.
             # Eine kaputte null-Datei (z. B. nach transientem Quellenausfall) darf den
             # Backup-Lauf NICHT blockieren — sonst keine Selbstheilung (Vorfall 17.06.2026).
-            if [ -f "$F" ] && python3 -c "import json,sys; d=json.load(open('$F')); gt=d.get('gospelTexts') or {}; sys.exit(0 if (gt.get('de') or {}).get('text') else 1)"; then
+            # Seit 14.12.2026 ALLE Sprachen pruefen, nicht nur de: am 12.12. lieferte
+            # Bolls.life en/pl nicht (gospelTexts.en/pl = null), die Datei galt wegen
+            # de trotzdem als vollstaendig und wurde nie nachgeholt -> Audio en/pl
+            # fuer den 15.12. fehlte. Unvollstaendige Tage werden jetzt neu erzeugt.
+            if [ -f "$F" ] && python3 -c "import json,sys; d=json.load(open('$F')); gt=d.get('gospelTexts') or {}; sys.exit(0 if all((gt.get(l) or {}).get('text') for l in ('de','en','pl','es','it','fr','pt')) else 1)"; then
               echo "✓ ${D} bereits vollständig — übersprungen."
               continue
             fi
