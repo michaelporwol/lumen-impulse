@@ -1,17 +1,17 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-14T02:55:42Z",
+  "generatedAt": "2026-12-14T05:23:13Z",
   "audio": {
     "de": {
       "gospel": {
         "url": "gospel-de.mp3",
-        "size": 1052464,
+        "size": 1053300,
         "duration": 65
       },
       "lectio": {
         "url": "gospel-de-lectio.mp3",
-        "size": 980575,
-        "duration": 61,
+        "size": 967200,
+        "duration": 60,
         "alignment_url": "gospel-de-lectio-alignment.json",
         "original_text_url": "gospel-de-lectio-original.txt"
       }
@@ -19,13 +19,13 @@
     "es": {
       "gospel": {
         "url": "gospel-es.mp3",
-        "size": 926240,
+        "size": 916627,
         "duration": 57
       },
       "lectio": {
         "url": "gospel-es-lectio.mp3",
-        "size": 833871,
-        "duration": 52,
+        "size": 830110,
+        "duration": 51,
         "alignment_url": "gospel-es-lectio-alignment.json",
         "original_text_url": "gospel-es-lectio-original.txt"
       }
@@ -33,13 +33,13 @@
     "it": {
       "gospel": {
         "url": "gospel-it.mp3",
-        "size": 950064,
-        "duration": 59
+        "size": 969290,
+        "duration": 60
       },
       "lectio": {
         "url": "gospel-it-lectio.mp3",
-        "size": 895729,
-        "duration": 55,
+        "size": 931256,
+        "duration": 58,
         "alignment_url": "gospel-it-lectio-alignment.json",
         "original_text_url": "gospel-it-lectio-original.txt"
       }
@@ -47,13 +47,13 @@
     "fr": {
       "gospel": {
         "url": "gospel-fr.mp3",
-        "size": 1024878,
-        "duration": 64
+        "size": 1021953,
+        "duration": 63
       },
       "lectio": {
         "url": "gospel-fr-lectio.mp3",
-        "size": 990606,
-        "duration": 61,
+        "size": 993950,
+        "duration": 62,
         "alignment_url": "gospel-fr-lectio-alignment.json",
         "original_text_url": "gospel-fr-lectio-original.txt"
       }
@@ -61,12 +61,12 @@
     "pt": {
       "gospel": {
         "url": "gospel-pt.mp3",
-        "size": 990606,
-        "duration": 61
+        "size": 996039,
+        "duration": 62
       },
       "lectio": {
         "url": "gospel-pt-lectio.mp3",
-        "size": 950064,
+        "size": 952154,
         "duration": 59,
         "alignment_url": "gospel-pt-lectio-alignment.json",
         "original_text_url": "gospel-pt-lectio-original.txt"
