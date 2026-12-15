@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-14",
-  "gospelRef": "Matthäus 21,23-27",
-  "gospelRefOriginal": "Matt 21:23-27",
+  "date": "2026-12-15",
+  "gospelRef": "Matthäus 21,28-32",
+  "gospelRefOriginal": "Matt 21:28-32",
   "gospelRefs": {
-    "de": "Matthäus 21,23-27",
-    "en": "Matthew 21,23-27",
-    "pl": "Mateusz 21,23-27",
-    "es": "Mateo 21,23-27",
-    "it": "Matteo 21,23-27",
-    "fr": "Matthieu 21,23-27",
-    "pt": "Mateus 21,23-27"
+    "de": "Matthäus 21,28-32",
+    "en": "Matthew 21,28-32",
+    "pl": "Mateusz 21,28-32",
+    "es": "Mateo 21,28-32",
+    "it": "Matteo 21,28-32",
+    "fr": "Matthieu 21,28-32",
+    "pt": "Mateus 21,28-32"
   },
-  "generatedAt": "2026-12-11T03:32:55.468Z",
+  "generatedAt": "2026-12-14T05:25:27.897Z",
   "gospelTexts": {
     "de": {
-      "text": "Und als er in den Tempel kam, traten, als er lehrte, die Hohenpriester und die Ältesten des Volkes zu ihm und sprachen: In welchem Recht tust du diese Dinge? und wer hat dir dieses Recht gegeben? Jesus aber antwortete und sprach zu ihnen: Auch ich will euch ein Wort fragen, und wenn ihr es mir saget, so werde auch ich euch sagen, in welchem Recht ich diese Dinge tue. Die Taufe Johannes, woher war sie? vom Himmel oder von Menschen? Sie aber überlegten bei sich selbst und sprachen: Wenn wir sagen: vom Himmel, so wird er zu uns sagen: Warum habt ihr ihm denn nicht geglaubt? Wenn wir aber sagen: von Menschen, -wir fürchten die Volksmenge, denn alle halten Johannes für einen Propheten. Und sie antworteten Jesu und sprachen: Wir wissen es nicht. Da sagte auch er zu ihnen: So sage auch ich euch nicht, in welchem Recht ich diese Dinge tue.",
+      "text": "Was dünkt euch aber? Ein Mensch hatte zwei Kinder; und er trat hin zu dem ersten und sprach: Kind, gehe heute hin, arbeite in meinem Weinberge. Er aber antwortete und sprach: Ich will nicht; danach aber gereute es ihn, und er ging hin. Und er trat hin zu dem zweiten und sprach desgleichen. Der aber antwortete und sprach: Ich gehe, Herr, und ging nicht. Welcher von den beiden hat den Willen des Vaters getan? Sie sagen zu ihm: Der erste. Jesus spricht zu ihnen: Wahrlich, ich sage euch, daß die Zöllner und die Huren euch vorangehen in das Reich Gottes. Denn Johannes kam zu euch im Wege der Gerechtigkeit, und ihr glaubtet ihm nicht; die Zöllner aber und die Huren glaubten ihm; euch aber, als ihr es sahet, gereute es danach nicht, um ihm zu glauben.",
       "reference": "Elberfelder 1871"
     },
     "en": {
-      "text": "And when he was come into the temple, the chief priests and the elders of the people came unto him as he was teaching, and said, By what authority doest thou these things? and who gave thee this authority? And Jesus answered and said unto them, I also will ask you one thing, which if ye tell me, I in like wise will tell you by what authority I do these things. The baptism of John, whence was it? from heaven, or of men? And they reasoned with themselves, saying, If we shall say, From heaven; he will say unto us, Why did ye not then believe him? But if we shall say, Of men; we fear the people; for all hold John as a prophet. And they answered Jesus, and said, We cannot tell. And he said unto them, Neither tell I you by what authority I do these things.",
+      "text": "But what think ye? A certain man had two sons; and he came to the first, and said, Son, go work to day in my vineyard. He answered and said, I will not: but afterward he repented, and went. And he came to the second, and said likewise. And he answered and said, I go, sir: and went not. Whether of them twain did the will of his father? They say unto him, The first. Jesus saith unto them, Verily I say unto you, That the publicans and the harlots go into the kingdom of God before you. For John came unto you in the way of righteousness, and ye believed him not: but the publicans and the harlots believed him: and ye, when ye had seen it, repented not afterward, that ye might believe him.",
       "reference": "King James Version"
     },
     "pl": {
-      "text": "A gdy on przyszedł do kościoła, przystąpili do niego, gdy uczył, przedniejsi kapłani i starsi ludu, mówiąc: Którąż mocą to czynisz? a kto ci dał tę moc? A odpowiadając Jezus, rzekł im: Spytam i ja was o jednę rzecz, którą jeźli mi powiecie, i ja wam powiem, którą mocą to czynię. Chrzest Jana skąd był? z nieba czyli z ludzi? A oni myśleli sami w sobie, mówiąc: Jeźli powiemy z nieba, rzecze nam: Czemużeście mu tedy nie uwierzyli? Jeźli zaś powiemy z ludzi, boimy się ludu; bo Jana wszyscy mają za proroka. A odpowiadając Jezusowi rzekli: Nie wiemy. Rzekł im i on: I ja wam nie powiem, którą mocą to czynię.",
+      "text": "Ale cóż się wam zda? Człowiek niektóry miał dwóch synów; a przystąpiwszy do pierwszego, rzekł: Synu! idź, rób dziś na winnicy mojej. Ale on odpowiadając rzekł: Nie chcę, a potem obaczywszy się, poszedł. A przystąpiwszy do drugiego, rzekł także; a on odpowiadając rzekł: Ja idę, panie! ale nie szedł. Któryż z tych dwóch uczynił wolę ojcowską? Rzekli mu: On pierwszy. Rzekł im Jezus: Zaprawdę powiadam wam, że was celnicy i wszetecznice uprzedzają do królestwa Bożego. Albowiem przyszedł do was Jan drogą sprawiedliwości, a nie uwierzyliście mu, ale celnicy i wszetecznice uwierzyli mu: a wy widząc to, przecież się nie obaczyliście, abyście mu uwierzyli.",
       "reference": "Biblia Gdańska 1881"
     },
     "es": {
-      "text": "Y como vino al templo, llegáronse á él cuando estaba enseñando, los príncipes de los sacerdotes y los ancianos del pueblo, diciendo: ¿Con qué autoridad haces esto? ¿y quién te dió esta autoridad? Y respondiendo Jesús, les dijo: Yo también os preguntaré una palabra, la cual si me dijereis, también yo os diré con qué autoridad hago esto. El bautismo de Juan, ¿de dónde era? ¿del cielo, ó de los hombres? Ellos entonces pensaron entre sí, diciendo: Si dijéremos, del cielo, nos dirá: ¿Por qué pues no le creísteis? Y si dijéremos, de los hombres, tememos al pueblo; porque todos tienen á Juan por profeta. Y respondiendo á Jesús, dijeron: No sabemos. Y él también les dijo: Ni yo os digo con qué autoridad hago esto.",
+      "text": "Mas, ¿qué os parece? Un hombre tenía dos hijos, y llegando al primero, le dijo: Hijo, ve hoy á trabajar en mi viña. Y respondiendo él, dijo: No quiero; mas después, arrepentido, fué. Y llegando al otro, le dijo de la misma manera; y respondiendo él, dijo: Yo, señor, voy. Y no fué. ¿Cuál de los dos hizo la voluntad de su padre? Dicen ellos: El primero. Díceles Jesús: De cierto os digo, que los publicanos y las rameras os van delante al reino de Dios. Porque vino á vosotros Juan en camino de justicia, y no le creísteis; y los publicanos y las rameras le creyeron; y vosotros, viendo esto, no os arrepentisteis después para creerle.",
       "reference": "Reina-Valera 1909"
     },
     "it": {
-      "text": "E quando fu venuto nel tempio, i capi sacerdoti e gli anziani del popolo si accostarono a lui, mentr’egli insegnava, e gli dissero: Con quale autorità fai tu queste cose? E chi t’ha data codesta autorità? E Gesù, rispondendo, disse loro: Anch’io vi domanderò una cosa: e se voi mi rispondete, anch’io vi dirò con quale autorità faccio queste cose. Il battesimo di Giovanni, d’onde veniva? dal cielo o dagli uomini? Ed essi ragionavan fra loro, dicendo: Se diciamo: Dal cielo, egli ci dirà: Perché dunque non gli credeste? E se diciamo: Dagli uomini, temiamo la moltitudine, perché tutti tengono Giovanni per profeta. Risposero dunque a Gesù, dicendo: Non lo sappiamo. E anch’egli disse loro: E neppur io vi dirò con quale autorità io fo queste cose.",
+      "text": "Or che vi par egli? Un uomo avea due figliuoli. Accostatosi al primo disse: Figliuolo, va’ oggi a lavorare nella vigna. Ed egli, rispondendo, disse: Vado, signore; ma non vi andò. E accostatosi al secondo, gli disse lo stesso. Ma egli, rispondendo, disse: Non voglio; ma poi, pentitosi, v’andò. Qual de’ due fece la volontà del padre? Essi gli dissero: L’ultimo. E Gesù a loro: Io vi dico in verità: I pubblicani e le meretrici vanno innanzi a voi nel regno di Dio. Poiché Giovanni è venuto a voi per la via della giustizia, e voi non gli avete creduto; ma i pubblicani e le meretrici gli hanno creduto; e voi, che avete veduto questo, neppur poi vi siete pentiti per credere a lui.",
       "reference": "Riveduta 1927"
     },
     "fr": {
-      "text": "Étant entré dans le temple, comme il enseignait, les Princes des prêtres et les Anciens s'approchèrent de lui et lui dirent: \" De quel droit faites-vous ces choses, et qui vous a donné ce pouvoir? \" Jésus leur répondit: \" Je vous ferai, moi aussi, une question, et, si vous y répondez, je vous dirai de quel droit je fais ces choses: Le baptême de Jean, d'où était-il? du ciel, ou des hommes? \" Mais ils faisaient en eux-mêmes cette réflexion: \" Si nous répondons: Du ciel, il nous dira: Pourquoi donc n'avez-vous pas cru en lui? Et si nous répondons: Des hommes, nous avons à craindre le peuple: car tout le monde tient Jean pour un prophète. \" Ils répondirent à Jésus: \" Nous ne savons. — Et moi, dit Jésus, je ne vous dis pas non plus de quel droit je fais ces choses. \"",
+      "text": "\" Mais que vous en semble? Un homme avait deux fils; s'adressant au premier, il lui dit: Mon fils, va travailler aujourd'hui à ma vigne. Celui-ci répondit: Je ne veux pas; mais ensuite, touché de repentir, il y alla. Puis, s'adressant à l'autre, il lui fit le même commandement. Celui-ci répondit: J'y vais, seigneur; et il n'y alla point. Lequel des deux a fait la volonté de son père? — Le premier, \" lui dirent-ils. Alors Jésus: \" Je vous le dis en vérité, les publicains et les courtisanes vous devancent dans le royaume de Dieu. Car Jean est venu à vous dans la voie de la justice, et vous n'avez pas cru en lui; mais les publicains et les courtisanes ont cru en lui, et vous, qui avez vu cela, vous ne vous êtes pas encore repentis pour croire en lui.",
       "reference": "Augustin Crampon 1923"
     },
     "pt": {
-      "text": "Quando ele entrou no templo, os principais sacerdotes e os anciãos do povo se aproximaram dele enquanto ele ensinava, e perguntaram: “Com que autoridade você faz estas coisas? E quem lhe deu essa autoridade?” Jesus lhes respondeu: “Eu também lhes farei uma pergunta; se me responderem, eu também lhes direi com que autoridade faço estas coisas. O batismo de João, de onde era? Do céu ou dos homens?” Eles discutiam entre si, dizendo: “Se dissermos: 'Do céu', ele nos perguntará: 'Então, por que vocês não creram nele?' Mas se dissermos: 'Dos homens', temos medo da multidão, pois todos consideram João como um profeta.” Então responderam a Jesus: “Não sabemos.” Ele também lhes disse: “Tampouco eu lhes direi com que autoridade faço estas coisas.",
+      "text": "Mas o que vocês acham? Um homem tinha dois filhos; chegando ao primeiro, disse: 'Filho, vá trabalhar hoje na minha vinha.' Ele respondeu: 'Não quero', mas depois mudou de ideia e foi. Chegando ao segundo, disse a mesma coisa. Ele respondeu: 'Eu vou, senhor', mas não foi. Qual dos dois fez a vontade do pai?” Eles lhe disseram: “O primeiro.” Jesus lhes disse: “Em verdade lhes digo que os cobradores de impostos e as prostitutas estão entrando no Reino de Deus antes de vocês. Porque João veio a vocês no caminho da justiça, e vocês não creram nele; mas os cobradores de impostos e as prostitutas creram nele. E vocês, mesmo depois de verem isso, não se arrependeram a ponto de crer nele.",
       "reference": "Bíblia Portuguesa Mundial"
     }
   }
