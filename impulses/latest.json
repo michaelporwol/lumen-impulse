@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-15",
-  "gospelRef": "Matthäus 21,28-32",
-  "gospelRefOriginal": "Matt 21:28-32",
+  "date": "2026-12-16",
+  "gospelRef": "Lukas 7,19-23",
+  "gospelRefOriginal": "Luke 7:19-23",
   "gospelRefs": {
-    "de": "Matthäus 21,28-32",
-    "en": "Matthew 21,28-32",
-    "pl": "Mateusz 21,28-32",
-    "es": "Mateo 21,28-32",
-    "it": "Matteo 21,28-32",
-    "fr": "Matthieu 21,28-32",
-    "pt": "Mateus 21,28-32"
+    "de": "Lukas 7,19-23",
+    "en": "Luke 7,19-23",
+    "pl": "Łukasz 7,19-23",
+    "es": "Lucas 7,19-23",
+    "it": "Luca 7,19-23",
+    "fr": "Luc 7,19-23",
+    "pt": "Lucas 7,19-23"
   },
-  "generatedAt": "2026-12-14T05:25:27.897Z",
+  "generatedAt": "2026-12-13T02:01:52.380Z",
   "gospelTexts": {
     "de": {
-      "text": "Was dünkt euch aber? Ein Mensch hatte zwei Kinder; und er trat hin zu dem ersten und sprach: Kind, gehe heute hin, arbeite in meinem Weinberge. Er aber antwortete und sprach: Ich will nicht; danach aber gereute es ihn, und er ging hin. Und er trat hin zu dem zweiten und sprach desgleichen. Der aber antwortete und sprach: Ich gehe, Herr, und ging nicht. Welcher von den beiden hat den Willen des Vaters getan? Sie sagen zu ihm: Der erste. Jesus spricht zu ihnen: Wahrlich, ich sage euch, daß die Zöllner und die Huren euch vorangehen in das Reich Gottes. Denn Johannes kam zu euch im Wege der Gerechtigkeit, und ihr glaubtet ihm nicht; die Zöllner aber und die Huren glaubten ihm; euch aber, als ihr es sahet, gereute es danach nicht, um ihm zu glauben.",
+      "text": "Und Johannes rief zwei seiner Jünger herzu und sandte sie zu Jesu und ließ ihm sagen:Bist du der Kommende, oder sollen wir auf eines anderen warten? Als aber die Männer zu ihm gekommen waren, sprachen sie: Johannes der Täufer hat uns zu dir gesandt und läßt dir sagen: Bist du der Kommende, oder sollen wir auf eines anderen warten? In jener Stunde aber heilte er viele von Krankheiten und Plagen und bösen Geistern, und vielen Blinden schenkte er das Gesicht. Und Jesus antwortete und sprach zu ihnen: Gehet hin und verkündet Johannes, was ihr gesehen und gehört habt: daß Blinde sehend werden, Lahme wandeln, Aussätzige gereinigt werden, Taube hören, Tote auferweckt werden, Armen gute Botschaft verkündigt wird; und glückselig ist, wer irgend sich nicht an mir ärgern wird.",
       "reference": "Elberfelder 1871"
     },
     "en": {
-      "text": "But what think ye? A certain man had two sons; and he came to the first, and said, Son, go work to day in my vineyard. He answered and said, I will not: but afterward he repented, and went. And he came to the second, and said likewise. And he answered and said, I go, sir: and went not. Whether of them twain did the will of his father? They say unto him, The first. Jesus saith unto them, Verily I say unto you, That the publicans and the harlots go into the kingdom of God before you. For John came unto you in the way of righteousness, and ye believed him not: but the publicans and the harlots believed him: and ye, when ye had seen it, repented not afterward, that ye might believe him.",
+      "text": "And John calling unto him two of his disciples sent them to Jesus, saying, Art thou he that should come? or look we for another? When the men were come unto him, they said, John Baptist hath sent us unto thee, saying, Art thou he that should come? or look we for another? And in that same hour he cured many of their infirmities and plagues, and of evil spirits; and unto many that were blind he gave sight. Then Jesus answering said unto them, Go your way, and tell John what things ye have seen and heard; how that the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached. And blessed is he, whosoever shall not be offended in me.",
       "reference": "King James Version"
     },
     "pl": {
-      "text": "Ale cóż się wam zda? Człowiek niektóry miał dwóch synów; a przystąpiwszy do pierwszego, rzekł: Synu! idź, rób dziś na winnicy mojej. Ale on odpowiadając rzekł: Nie chcę, a potem obaczywszy się, poszedł. A przystąpiwszy do drugiego, rzekł także; a on odpowiadając rzekł: Ja idę, panie! ale nie szedł. Któryż z tych dwóch uczynił wolę ojcowską? Rzekli mu: On pierwszy. Rzekł im Jezus: Zaprawdę powiadam wam, że was celnicy i wszetecznice uprzedzają do królestwa Bożego. Albowiem przyszedł do was Jan drogą sprawiedliwości, a nie uwierzyliście mu, ale celnicy i wszetecznice uwierzyli mu: a wy widząc to, przecież się nie obaczyliście, abyście mu uwierzyli.",
+      "text": "Posłał je do Jezusa, mówiąc: Tyżeś jest ten, który ma przyjść, czyli inszego czekać mamy? A gdy przyszli do niego mężowie oni, rzekli: Jan Chrzciciel posłał nas do ciebie, mówiąc: Tyżeś jest ten, który ma przyjść, czyli inszego czekać mamy? A onejże godziny wiele ich uzdrowił od chorób, od niemocy, i od duchów złych, i wiele ślepych wzrokiem darował. A odpowiadając Jezus, rzekł im: Szedłszy oznajmijcie Janowi, coście widzieli i słyszeli, iż ślepi widzą, chromi chodzą, trędowaci biorą oczyszczenie, głusi słyszą, umarli zmartwychwstają, a ubogim opowiadana bywa Ewangielija. A błogosławiony jest, kto by się nie zgorszył ze mnie.",
       "reference": "Biblia Gdańska 1881"
     },
     "es": {
-      "text": "Mas, ¿qué os parece? Un hombre tenía dos hijos, y llegando al primero, le dijo: Hijo, ve hoy á trabajar en mi viña. Y respondiendo él, dijo: No quiero; mas después, arrepentido, fué. Y llegando al otro, le dijo de la misma manera; y respondiendo él, dijo: Yo, señor, voy. Y no fué. ¿Cuál de los dos hizo la voluntad de su padre? Dicen ellos: El primero. Díceles Jesús: De cierto os digo, que los publicanos y las rameras os van delante al reino de Dios. Porque vino á vosotros Juan en camino de justicia, y no le creísteis; y los publicanos y las rameras le creyeron; y vosotros, viendo esto, no os arrepentisteis después para creerle.",
+      "text": "Y envió á Jesús, diciendo: ¿Eres tú aquél que había de venir, ó esperaremos á otro? Y como los hombres vinieron á él, dijeron: Juan el Bautista nos ha enviado á ti, diciendo: ¿Eres tú aquél que había de venir, ó esperaremos á otro? Y en la misma hora sanó á muchos de enfermedades y plagas, y de espíritus malos; y á muchos ciegos dió la vista. Y respondiendo Jesús, les dijo: Id, dad las nuevas á Juan de lo que habéis visto y oído: que los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos resucitan, á los pobres es anunciado el evangelio: Y bienaventurado es el que no fuere escandalizado en mí.",
       "reference": "Reina-Valera 1909"
     },
     "it": {
-      "text": "Or che vi par egli? Un uomo avea due figliuoli. Accostatosi al primo disse: Figliuolo, va’ oggi a lavorare nella vigna. Ed egli, rispondendo, disse: Vado, signore; ma non vi andò. E accostatosi al secondo, gli disse lo stesso. Ma egli, rispondendo, disse: Non voglio; ma poi, pentitosi, v’andò. Qual de’ due fece la volontà del padre? Essi gli dissero: L’ultimo. E Gesù a loro: Io vi dico in verità: I pubblicani e le meretrici vanno innanzi a voi nel regno di Dio. Poiché Giovanni è venuto a voi per la via della giustizia, e voi non gli avete creduto; ma i pubblicani e le meretrici gli hanno creduto; e voi, che avete veduto questo, neppur poi vi siete pentiti per credere a lui.",
+      "text": "Ed egli, chiamati a sé due dei suoi discepoli, li mandò al Signore a dirgli: Sei tu colui che ha da venire o ne aspetteremo noi un altro? E quelli, presentatisi a Gesù, gli dissero: Giovanni Battista ci ha mandati da te a dirti: Sei tu colui che ha da venire, o ne aspetteremo noi un altro? In quella stessa ora, Gesù guarì molti di malattie, di flagelli e di spiriti maligni, e a molti ciechi donò la vista. E, rispondendo, disse loro: Andate a riferire a Giovanni quel che avete veduto e udito: i ciechi ricuperano la vista, gli zoppi camminano, i lebbrosi sono mondati, i sordi odono, i morti risuscitano, l’Evangelo è annunziato ai poveri. E beato colui che non si sarà scandalizzato di me!",
       "reference": "Riveduta 1927"
     },
     "fr": {
-      "text": "\" Mais que vous en semble? Un homme avait deux fils; s'adressant au premier, il lui dit: Mon fils, va travailler aujourd'hui à ma vigne. Celui-ci répondit: Je ne veux pas; mais ensuite, touché de repentir, il y alla. Puis, s'adressant à l'autre, il lui fit le même commandement. Celui-ci répondit: J'y vais, seigneur; et il n'y alla point. Lequel des deux a fait la volonté de son père? — Le premier, \" lui dirent-ils. Alors Jésus: \" Je vous le dis en vérité, les publicains et les courtisanes vous devancent dans le royaume de Dieu. Car Jean est venu à vous dans la voie de la justice, et vous n'avez pas cru en lui; mais les publicains et les courtisanes ont cru en lui, et vous, qui avez vu cela, vous ne vous êtes pas encore repentis pour croire en lui.",
+      "text": "il en appela deux, et les envoya vers Jésus pour lui dire: \" Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? \" Etant donc venus à lui: \" Jean-Baptiste, lui dirent-ils, nous a envoyés vers vous pour vous demander: Etes-vous celui qui doit venir, ou devons-nous en attendre un autre? \" — A ce moment même, Jésus guérit un grand nombre de personnes affligées par la maladie, les infirmités, ou les esprits malins, et accorda la vue à plusieurs aveugles. — Puis il répondit aux envoyés: \" Allez rapporter à Jean ce que vous avez vu et entendu: les aveugles voient, les boiteux marchent, les lépreux sont purifiés, les sourds entendent, les morts ressuscitent, les pauvres sont évangélisés. Heureux celui qui ne se scandalise pas en moi! \"",
       "reference": "Augustin Crampon 1923"
     },
     "pt": {
-      "text": "Mas o que vocês acham? Um homem tinha dois filhos; chegando ao primeiro, disse: 'Filho, vá trabalhar hoje na minha vinha.' Ele respondeu: 'Não quero', mas depois mudou de ideia e foi. Chegando ao segundo, disse a mesma coisa. Ele respondeu: 'Eu vou, senhor', mas não foi. Qual dos dois fez a vontade do pai?” Eles lhe disseram: “O primeiro.” Jesus lhes disse: “Em verdade lhes digo que os cobradores de impostos e as prostitutas estão entrando no Reino de Deus antes de vocês. Porque João veio a vocês no caminho da justiça, e vocês não creram nele; mas os cobradores de impostos e as prostitutas creram nele. E vocês, mesmo depois de verem isso, não se arrependeram a ponto de crer nele.",
+      "text": "João, chamando a si dois dos seus discípulos, enviou-os a Jesus, dizendo: “És tu aquele que há de vir, ou devemos esperar outro?” Quando os homens chegaram a ele, disseram: “João Batista nos enviou a ti, dizendo: 'És tu aquele que vem, ou devemos esperar outro?'” Naquela mesma hora, ele curou muitos de doenças, de pragas e de espíritos malignos; e a muitos que eram cegos, ele concedeu a visão. Jesus lhes respondeu: “Vão e contem a João as coisas que vocês viram e ouviram: os cegos veem, os coxos andam, os leprosos são purificados, os surdos ouvem, os mortos são ressuscitados e aos pobres é anunciado o evangelho. Bem-aventurado é aquele que não encontra em mim motivo de tropeço.”",
       "reference": "Bíblia Portuguesa Mundial"
     }
   }
