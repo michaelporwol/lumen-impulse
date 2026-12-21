@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-21",
-  "gospelRef": "Lukas 1,39-45",
-  "gospelRefOriginal": "Luke 1:39-45",
+  "date": "2026-12-22",
+  "gospelRef": "Lukas 1,46-56",
+  "gospelRefOriginal": "Luke 1:46-56",
   "gospelRefs": {
-    "de": "Lukas 1,39-45",
-    "en": "Luke 1,39-45",
-    "pl": "Łukasz 1,39-45",
-    "es": "Lucas 1,39-45",
-    "it": "Luca 1,39-45",
-    "fr": "Luc 1,39-45",
-    "pt": "Lucas 1,39-45"
+    "de": "Lukas 1,46-56",
+    "en": "Luke 1,46-56",
+    "pl": "Łukasz 1,46-56",
+    "es": "Lucas 1,46-56",
+    "it": "Luca 1,46-56",
+    "fr": "Luc 1,46-56",
+    "pt": "Lucas 1,46-56"
   },
-  "generatedAt": "2026-12-18T01:55:35.025Z",
+  "generatedAt": "2026-12-19T01:52:32.773Z",
   "gospelTexts": {
     "de": {
-      "text": "Maria aber stand in selbigen Tagen auf und ging mit Eile nach dem Gebirge, in eine Stadt Judas; und sie kam in das Haus des Zacharias und begrüßte die Elisabeth. Und es geschah, als Elisabeth den Gruß der Maria hörte, hüpfte das Kind in ihrem Leibe; und Elisabeth wurde mit Heiligem Geiste erfüllt und rief aus mit lauter Stimme und sprach: Gesegnet bist du unter den Weibern, und gesegnet ist die Frucht deines Leibes! Und woher mir dieses, daß die Mutter meines Herrn zu mir kommt? Denn siehe, wie die Stimme deines Grußes in meine Ohren drang, hüpfte das Kind vor Freude in meinem Leibe. Und glückselig, die geglaubt hat, denn es wird zur Erfüllung kommen, was von dem Herrn zu ihr geredet ist! -",
+      "text": "Und Maria sprach: Meine Seele erhebt den Herrn, und mein Geist hat frohlockt in Gott, meinem Heilande; denn er hat hingeblickt auf die Niedrigkeit seiner Magd; denn siehe, von nun an werden mich glückselig preisen alle Geschlechter. Denn große Dinge hat der Mächtige an mir getan, und heilig ist sein Name; und seine Barmherzigkeit ist von Geschlecht zu Geschlecht über die, welche ihn fürchten. Er hat Macht geübt mit seinem Arm; er hat zerstreut, die in der Gesinnung ihres Herzens hochmütig sind. Er hat Mächtige von Thronen hinabgestoßen, und Niedrige erhöht. Hungrige hat er mit Gütern erfüllt, und Reiche leer fortgeschickt. Er hat sich Israels, seines Knechtes, angenommen, damit er eingedenk sei der Barmherzigkeit (wie er zu unseren Vätern geredet hat) gegen Abraham und seinen Samen in Ewigkeit. - Und Maria blieb ungefähr drei Monate bei ihr; und sie kehrte nach ihrem Hause zurück.",
       "reference": "Elberfelder 1871"
     },
     "en": {
-      "text": "And Mary arose in those days, and went into the hill country with haste, into a city of Juda; And entered into the house of Zacharias, and saluted Elisabeth. And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost: And she spake out with a loud voice, and said, Blessed art thou among women, and blessed is the fruit of thy womb. And whence is this to me, that the mother of my Lord should come to me? For, lo, as soon as the voice of thy salutation sounded in mine ears, the babe leaped in my womb for joy. And blessed is she that believed: for there shall be a performance of those things which were told her from the Lord.",
+      "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour. For he hath regarded the low estate of his handmaiden: for, behold, from henceforth all generations shall call me blessed. For he that is mighty hath done to me great things; and holy is his name. And his mercy is on them that fear him from generation to generation. He hath shewed strength with his arm; he hath scattered the proud in the imagination of their hearts. He hath put down the mighty from their seats, and exalted them of low degree. He hath filled the hungry with good things; and the rich he hath sent empty away. He hath holpen his servant Israel, in remembrance of his mercy; As he spake to our fathers, to Abraham, and to his seed for ever. And Mary abode with her about three months, and returned to her own house.",
       "reference": "King James Version"
     },
     "pl": {
-      "text": "Tedy wstawszy Maryja w onych dniach, poszła w górną krainę z kwapieniem do miasta Judzkiego. A wszedłszy w dom Zacharyjaszowy, pozdrowiła Elżbietę. I stało się, skoro usłyszała Elżbieta pozdrowienie Maryi, skoczyło niemowlątko w żywocie jej, i napełniona jest Elżbieta Duchem Świętym. I zawołała głosem wielkim, i rzekła: Błogosławionaś ty między niewiastami, i błogosławiony owoc żywota twego! A skądże mi to, iż przyszła matka Pana mego do mnie? Albowiem jako doszedł głos pozdrowienia twego do uszów moich, podskoczyło od radości niemowlątko w żywocie moim. A błogosławiona, która uwierzyła: Gdyż się wykonają te rzeczy, które jej są opowiedziane od Pana.",
+      "text": "Tedy rzekła Maryja: Wielbi dusza moja Pana; I rozradował się duch mój w Bogu, zbawicielu moim, Iż wejrzał na uniżenie służebnicy swojej; albowiem oto odtąd błogosławioną mię zwać będą wszystkie narody. Bo mi uczynił wielkie rzeczy ten, który mocny jest, i święte imię jego; I którego miłosierdzie zostaje od narodu do narodu nad tymi, co się go boją. Dokazał mocy ramieniem swojem, i rozproszył pyszne w myślach serca ich. Ściągnął mocarze z stolic ich, a wywyższył uniżone. Łaknące napełnił dobremi rzeczami, a bogacze rozpuścił próżne. Przyjął Izraela, sługę swego, pamiętając na miłosierdzie swoje. Jako mówił do ojców naszych, do Abrahama i nasienia jego na wieki. I została z nią Maryja jakoby trzy miesiące; potem się wróciła do domu swego.",
       "reference": "Biblia Gdańska 1881"
     },
     "es": {
-      "text": "En aquellos días levantándose María, fué á la montaña con priesa, á una ciudad de Judá; Y entró en casa de Zacarías, y saludó á Elisabet. Y aconteció, que como oyó Elisabet la salutación de María, la criatura saltó en su vientre; y Elisabet fué llena del Espíritu Santo, Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre. ¿Y de dónde esto á mí, que la madre de mi Señor venga á mí? Porque he aquí, como llegó la voz de tu salutación á mis oídos, la criatura saltó de alegría en mi vientre. Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.",
+      "text": "Entonces María dijo: engrandece mi alma al Señor; Y mi espíritu se alegró en Dios mi Salvador. Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones. Porque me ha hecho grandes cosas el Poderoso; y santo es su nombre. Y su misericordia de generación á generación á los que le temen. Hizo valentía con su brazo: esparció los soberbios del pensamiento de su corazón. Quitó los poderosos de los tronos, y levantó á los humildes. A los hambrientos hinchió de bienes; y á los ricos envió vacíos. Recibió á Israel su siervo, acordándose de la misericordia, Como habló á nuestros padres á Abraham y á su simiente para siempre. Y se quedó María con ella como tres meses: después se volvió á su casa.",
       "reference": "Reina-Valera 1909"
     },
     "it": {
-      "text": "In que’ giorni Maria si levò e se ne andò in fretta nella regione montuosa, in una città di Giuda, ed entrò in casa di Zaccaria e salutò Elisabetta. E avvenne che come Elisabetta ebbe udito il saluto di Maria, il bambino le balzò nel seno; ed Elisabetta fu ripiena di Spirito Santo, e a gran voce esclamò: Benedetta sei tu fra le donne, e benedetto è il frutto del tuo seno! E come mai m’è dato che la madre del mio Signore venga da me? Poiché ecco, non appena la voce del tuo saluto m’è giunta agli orecchi, il bambino m’è per giubilo balzato nel seno. E beata è colei che ha creduto, perché le cose dettele da parte del Signore avranno compimento.",
+      "text": "E Maria disse: \"L’anima mia magnifica il Signore, e lo spirito mio esulta in Dio mio Salvatore, poich’egli ha riguardato alla bassezza della sua ancella. Perché ecco, d’ora innanzi tutte le età mi chiameranno beata, poiché il Potente mi ha fatto grandi cose. Santo è il suo nome e la sua misericordia è d’età in età per quelli che lo temono. Egli ha operato potentemente col suo braccio ha disperso quelli ch’eran superbi ne’ pensieri del cuor loro; ha tratto giù dai troni i potenti, ed ha innalzato gli umili; ha ricolmato di beni i famelici, e ha rimandati a vuoto i ricchi. Ha soccorso Israele, suo servitore, ricordandosi della misericordia di cui avea parlato ai nostri padri, verso Abramo e verso la sua progenie in perpetuo\". E Maria rimase con Elisabetta circa tre mesi; poi se ne tornò a casa sua.",
       "reference": "Riveduta 1927"
     },
     "fr": {
-      "text": "En ces jours-là, Marie se levant, s'en alla en hâte au pays des montagnes, en une ville de Juda. Et elle entra dans la maison de Zacharie, et salua Elisabeth. Or, dès qu'Elisabeth eut entendu la salutation de Marie, l'enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit. Et élevant la voix, elle s'écria: \" Vous êtes bénie entre les femmes, et le fruit de vos entrailles est béni. Et d'où m'est-il donné que la mère de mon Seigneur vienne à moi? Car votre voix, lorsque vous m'avez saluée, n'a pas plus tôt frappé mes oreilles, que mon enfant a tressailli de joie dans mon sein. Heureuse celle qui a cru! car elles seront accomplies les choses qui lui ont été dites de la part du Seigneur! \"",
+      "text": "Et Marie dit: \" Mon âme glorifie le Seigneur. Et mon esprit tressaille de joie en Dieu, mon Sauveur, Parce qu'il a jeté les yeux sur la bassesse de sa servante. Voici, en effet, que désormais toutes les générations m'appelleront bienheureuse, Parce qu'il a fait en moi de grandes choses, Celui qui est puissant, Et dont le nom est saint, Et dont la miséricorde s'étend d'âge en âge, Sur ceux qui le craignent. Il a déployé la force de son bras; Il a dissipé ceux qui s'enorgueillissaient dans les pensées de leur cœur; Il a renversé de leur trône les potentats, Et il a élevé les petits; Il a comblé de biens les affamés, Et les riches, il les a renvoyés les mains vides. Il a pris soin d'Israël son serviteur, Se ressouvenant de sa miséricorde, (Ainsi qu'il l'avait promis à nos pères) Envers Abraham et sa race, pour toujours. \" Marie demeura avec Elisabeth environ trois mois, et s'en retourna chez elle.",
       "reference": "Augustin Crampon 1923"
     },
     "pt": {
-      "text": "Maria levantou-se naqueles dias e foi apressadamente para a região montanhosa, para uma cidade de Judá, e entrou na casa de Zacarias e saudou Isabel. Quando Isabel ouviu a saudação de Maria, o bebê saltou em seu ventre; e Isabel ficou cheia do Espírito Santo. Ela exclamou em alta voz e disse: “Bendita é você entre as mulheres, e bendito é o fruto do seu ventre! Por que sou tão favorecida, para que a mãe do meu Senhor venha a mim? Pois, assim que ouvi a sua saudação, o bebê saltou de alegria em meu ventre! Bem-aventurada é aquela que creu, pois haverá o cumprimento das coisas que lhe foram ditas da parte do Senhor!”",
+      "text": "Maria disse: “A minha alma engrandece ao Senhor. O meu espírito se alegrou em Deus, meu Salvador, pois ele olhou para a condição humilde de sua serva. Pois eis que, de agora em diante, todas as gerações me chamarão bem-aventurada. Pois o Poderoso fez grandes coisas por mim. Santo é o seu nome. A sua misericórdia é de geração em geração sobre aqueles que o temem. Ele demonstrou força com o seu braço. Ele dispersou os soberbos na imaginação dos seus corações. Ele derrubou os príncipes de seus tronos, e exaltou os humildes. Ele encheu de bens os famintos. Ele despediu os ricos de mãos vazias. Ele auxiliou a Israel, seu servo, para se lembrar da misericórdia, como ele falou aos nossos pais, a Abraão e à sua descendência para sempre.” Maria ficou com ela cerca de três meses, e então voltou para a sua casa.",
       "reference": "Bíblia Portuguesa Mundial"
     }
   }
