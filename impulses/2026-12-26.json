@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-26",
+  "gospelRef": "Matthäus 10,17-22",
+  "gospelRefOriginal": "Matt 10:17-22",
+  "gospelRefs": {
+    "de": "Matthäus 10,17-22",
+    "en": "Matthew 10,17-22",
+    "pl": "Mateusz 10,17-22",
+    "es": "Mateo 10,17-22",
+    "it": "Matteo 10,17-22",
+    "fr": "Matthieu 10,17-22",
+    "pt": "Mateus 10,17-22"
+  },
+  "generatedAt": "2026-12-23T03:03:17.149Z",
+  "gospelTexts": {
+    "de": {
+      "text": "Hütet euch aber vor den Menschen; denn sie werden euch an Synedrien überliefern und in ihren Synagogen euch geißeln; und auch vor Statthalter und Könige werdet ihr geführt werden um meinetwillen, ihnen und den Nationen zum Zeugnis. Wenn sie euch aber überliefern, so seid nicht besorgt, wie oder was ihr reden sollt; denn es wird euch in jener Stunde gegeben werden, was ihr reden sollt. Denn nicht ihr seid die Redenden, sondern der Geist eures Vaters, der in euch redet. Es wird aber der Bruder den Bruder zum Tode überliefern, und der Vater das Kind; und Kinder werden sich erheben wider die Eltern und sie zum Tode bringen. Und ihr werdet von allen gehaßt werden um meines Namens willen. Wer aber ausharrt bis ans Ende, dieser wird errettet werden.",
+      "reference": "Elberfelder 1871"
+    },
+    "en": {
+      "text": "But beware of men: for they will deliver you up to the councils, and they will scourge you in their synagogues; And ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles. But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak. For it is not ye that speak, but the Spirit of your Father which speaketh in you. And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death. And ye shall be hated of all men for my name's sake: but he that endureth to the end shall be saved.",
+      "reference": "King James Version"
+    },
+    "pl": {
+      "text": "A strzeżcie się ludzi; albowiem was będą wydawać do rady, i w zgromadzeniach swoich was biczować będą. Także przed starosty i przed króle wodzeni będziecie dla mnie, na świadectwo przeciwko nim i poganom. Ale gdy was podadzą, nie troszczcie się, jako i co byście mówili; albowiem wam dano będzie onejże godziny, co byście mówili; Bo wy nie jesteście, którzy mówicie, ale duch Ojca waszego, który mówi w was. I wyda brat brata na śmierć, i ojciec syna, i powstaną dzieci przeciwko rodzicom, i będą je zabijać. I będziecie w nienawiści u wszystkich dla imienia mego; ale kto wytrwa do końca, ten będzie zbawion.",
+      "reference": "Biblia Gdańska 1881"
+    },
+    "es": {
+      "text": "Y guardaos de los hombres: porque os entregarán en concilios, y en sus sinagogas os azotarán; Y aun á príncipes y á reyes seréis llevados por causa de mí, por testimonio á ellos y á los Gentiles. Mas cuando os entregaren, no os apuréis por cómo ó qué hablaréis; porque en aquella hora os será dado qué habéis de hablar. Porque no sois vosotros los que habláis, sino el Espíritu de vuestro Padre que habla en vosotros. Y el hermano entregará al hermano á la muerte, y el padre al hijo; y los hijos se levantarán contra los padres, y los harán morir. Y seréis aborrecidos de todos por mi nombre; mas el que soportare hasta el fin, éste será salvo.",
+      "reference": "Reina-Valera 1909"
+    },
+    "it": {
+      "text": "E guardatevi dagli uomini; perché vi metteranno in man de’ tribunali e vi flagelleranno nelle loro sinagoghe; e sarete menati davanti a governatori e re per cagion mia, per servir di testimonianza dinanzi a loro ed ai Gentili. Ma quando vi metteranno nelle loro mani, non siate in ansietà del come parlerete o di quel che avrete a dire; perché in quell’ora stessa vi sarà dato ciò che avrete a dire. Poiché non siete voi che parlate, ma è lo Spirito del Padre vostro che parla in voi. Or il fratello darà il fratello a morte, e il padre il figliuolo; e i figliuoli si leveranno contro i genitori e li faranno morire. E sarete odiati da tutti a cagion del mio nome; ma chi avrà perseverato sino alla fine sarà salvato.",
+      "reference": "Riveduta 1927"
+    },
+    "fr": {
+      "text": "Tenez-vous en garde contre les hommes; car ils vous livreront à leurs tribunaux, et vous flagelleront dans leurs synagogues. Vous serez menés à cause de moi devant les gouverneurs et les rois, pour me rendre témoignage devant eux et devant les Gentils. Lorsqu'on vous livrera, ne pensez ni à la manière dont vous parlerez, ni à ce que vous devrez dire: ce que vous aurez à dire vous sera donné à l'heure même. Car ce n'est pas vous qui parlerez; mais c'est l'Esprit de votre Père qui parlera en vous. Le frère livrera son frère à la mort, et le père son enfant, et les enfants s'élèveront contre leurs parents et les feront mourir. Vous serez en haine à tous à cause de mon nom; mais celui qui persévérera jusqu'à la fin, celui-là sera sauvé.",
+      "reference": "Augustin Crampon 1923"
+    },
+    "pt": {
+      "text": "Mas tenham cuidado com os homens, pois eles os entregarão aos tribunais e os açoitarão em suas sinagogas. Sim, e vocês serão levados à presença de governadores e reis por minha causa, para servir de testemunho a eles e às nações. Mas, quando os entregarem, não fiquem ansiosos sobre como ou o que irão falar, pois naquela mesma hora lhes será dado o que dizer. Pois não são vocês que falam, mas o Espírito do Pai de vocês é quem fala em vocês. “O irmão entregará o irmão à morte, e o pai ao seu filho. Os filhos se levantarão contra os pais e os farão morrer. Vocês serão odiados por todos por causa do meu nome, mas aquele que perseverar até o fim será salvo.",
+      "reference": "Bíblia Portuguesa Mundial"
+    }
+  }
+}
