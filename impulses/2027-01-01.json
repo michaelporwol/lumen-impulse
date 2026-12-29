@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-01",
+  "gospelRef": "Lukas 2,16-21",
+  "gospelRefOriginal": "Luke 2:16-21",
+  "gospelRefs": {
+    "de": "Lukas 2,16-21",
+    "en": "Luke 2,16-21",
+    "pl": "Łukasz 2,16-21",
+    "es": "Lucas 2,16-21",
+    "it": "Luca 2,16-21",
+    "fr": "Luc 2,16-21",
+    "pt": "Lucas 2,16-21"
+  },
+  "generatedAt": "2026-12-29T00:47:45.986Z",
+  "gospelTexts": {
+    "de": {
+      "text": "Und sie kamen eilends und fanden sowohl Maria als Joseph, und das Kind in der Krippe liegend. Als sie es aber gesehen hatten, machten sie überall das Wort kund, welches über dieses Kindlein zu ihnen geredet worden war. Und alle, die es hörten, verwunderten sich über das, was von den Hirten zu ihnen gesagt wurde. Maria aber bewahrte alle diese Worte und erwog sie in ihrem Herzen. Und die Hirten kehrten um, indem sie Gott verherrlichten und lobten über alles, was sie gehört und gesehen hatten, so wie es ihnen gesagt worden war. Und als acht Tage erfüllt waren, daß man ihn beschneiden sollte, da wurde sein Name Jesus genannt, welcher von dem Engel genannt worden war, ehe er im Leibe empfangen wurde.",
+      "reference": "Elberfelder 1871"
+    },
+    "en": {
+      "text": "And they came with haste, and found Mary, and Joseph, and the babe lying in a manger. And when they had seen it, they made known abroad the saying which was told them concerning this child. And all they that heard it wondered at those things which were told them by the shepherds. But Mary kept all these things, and pondered them in her heart. And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them. And when eight days were accomplished for the circumcising of the child, his name was called JESUS, which was so named of the angel before he was conceived in the womb.",
+      "reference": "King James Version"
+    },
+    "pl": {
+      "text": "A tak spiesząc się, przyszli i znaleźli Maryję i Józefa, i ono niemowlątko leżące w żłobie. I ujrzawszy rozsławili to, co im było powiedziano o tem dzieciątku. A wszyscy, którzy słyszeli, dziwowali się temu, co im pasterze powiadali. Lecz Maryja zachowywała wszystkie te słowa, uważając je w sercu swojem. I wrócili się pasterze, wielbiąc i chwaląc Boga ze wszystkiego, co słyszeli i widzieli, tak jako im było powiedziano. A gdy się wypełniło ośm dni, aby obrzezano ono dzieciątko, tedy imię jego nazwane jest Jezus, którem było nazwane od Anioła, pierwej niż się w żywocie poczęło.",
+      "reference": "Biblia Gdańska 1881"
+    },
+    "es": {
+      "text": "Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre. Y viéndolo, hicieron notorio lo que les había sido dicho del niño. Y todos los que oyeron, se maravillaron de lo que los pastores les decían. Mas María guardaba todas estas cosas, confiriéndolas en su corazón. Y se volvieron los pastores glorificando y alabando á Dios de todas las cosas que habían oído y visto, como les había sido dicho. Y pasados los ocho días para circuncidar al niño, llamaron su nombre JESÚS; el cual le fué puesto por el ángel antes que él fuese concebido en el vientre.",
+      "reference": "Reina-Valera 1909"
+    },
+    "it": {
+      "text": "E andarono in fretta, e trovarono Maria e Giuseppe ed il bambino giacente nella mangiatoia; e vedutolo, divulgarono ciò ch’era loro stato detto di quel bambino. E tutti quelli che li udirono si maravigliarono delle cose dette loro dai pastori. Or Maria serbava in sé tutte quelle cose, collegandole insieme in cuor suo. E i pastori se ne tornarono, glorificando e lodando Iddio per tutto quello che aveano udito e visto, com’era loro stato annunziato. E quando furono compiuti gli otto giorni in capo ai quali e’ doveva esser circonciso, gli fu posto il nome di Gesù, che gli era stato dato dall’angelo prima ch’ei fosse concepito nel seno.",
+      "reference": "Riveduta 1927"
+    },
+    "fr": {
+      "text": "Ils s'y rendirent en toute hâte, et trouvèrent Marie, Joseph, et le nouveau-né couché dans la crèche. Après l'avoir vu, ils publièrent la révélation qui leur avait été faite au sujet de cet Enfant. Et tous ceux qui les entendirent furent dans l'admiration de ce que leur disaient les bergers. Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur. Et les bergers s'en retournèrent, glorifiant et louant Dieu de tout ce qu'ils avaient vu et entendu, selon ce qui leur avait été annoncé. Les huit jours étant accomplis, pour la circoncision de l'Enfant, il fut appelé Jésus, nom que l'ange lui avait donné avant qu'il eût été conçu dans le sein maternel.",
+      "reference": "Augustin Crampon 1923"
+    },
+    "pt": {
+      "text": "Eles foram apressadamente e encontraram Maria e José, e o bebê deitado na manjedoura. Quando o viram, contaram a todos o que lhes havia sido dito a respeito daquele menino. Todos os que ouviram ficaram admirados com o que os pastores lhes contaram. Mas Maria guardava todas essas palavras, meditando nelas em seu coração. Os pastores voltaram, glorificando e louvando a Deus por todas as coisas que tinham ouvido e visto, exatamente como lhes havia sido dito. Quando se completaram os oito dias para a circuncisão do menino, ele recebeu o nome de Jesus, o nome que o anjo havia dado antes que ele fosse concebido no ventre.",
+      "reference": "Bíblia Portuguesa Mundial"
+    }
+  }
+}
