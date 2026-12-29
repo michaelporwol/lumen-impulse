@@ -1,17 +1,17 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T03:33:06Z",
+  "generatedAt": "2026-12-29T19:29:09Z",
   "audio": {
     "de": {
       "gospel": {
         "url": "gospel-de.mp3",
-        "size": 1932268,
-        "duration": 120
+        "size": 1895070,
+        "duration": 118
       },
       "lectio": {
         "url": "gospel-de-lectio.mp3",
-        "size": 1872082,
-        "duration": 116,
+        "size": 1853274,
+        "duration": 115,
         "alignment_url": "gospel-de-lectio-alignment.json",
         "original_text_url": "gospel-de-lectio-original.txt"
       }
@@ -19,12 +19,12 @@
     "en": {
       "gospel": {
         "url": "gospel-en.mp3",
-        "size": 1973646,
-        "duration": 123
+        "size": 1956927,
+        "duration": 122
       },
       "lectio": {
         "url": "gospel-en-lectio.mp3",
-        "size": 1891308,
+        "size": 1893398,
         "duration": 118,
         "alignment_url": "gospel-en-lectio-alignment.json",
         "original_text_url": "gospel-en-lectio-original.txt"
@@ -33,13 +33,13 @@
     "pl": {
       "gospel": {
         "url": "gospel-pl.mp3",
-        "size": 1734573,
-        "duration": 108
+        "size": 1747948,
+        "duration": 109
       },
       "lectio": {
         "url": "gospel-pl-lectio.mp3",
-        "size": 1810224,
-        "duration": 113,
+        "size": 1767174,
+        "duration": 110,
         "alignment_url": "gospel-pl-lectio-alignment.json",
         "original_text_url": "gospel-pl-lectio-original.txt"
       }
@@ -47,13 +47,13 @@
     "es": {
       "gospel": {
         "url": "gospel-es.mp3",
-        "size": 1874172,
-        "duration": 117
+        "size": 1866230,
+        "duration": 116
       },
       "lectio": {
         "url": "gospel-es-lectio.mp3",
-        "size": 1809806,
-        "duration": 113,
+        "size": 1806462,
+        "duration": 112,
         "alignment_url": "gospel-es-lectio-alignment.json",
         "original_text_url": "gospel-es-lectio-original.txt"
       }
@@ -61,12 +61,12 @@
     "it": {
       "gospel": {
         "url": "gospel-it.mp3",
-        "size": 1896741,
-        "duration": 118
+        "size": 1880859,
+        "duration": 117
       },
       "lectio": {
         "url": "gospel-it-lectio.mp3",
-        "size": 1836555,
+        "size": 1831958,
         "duration": 114,
         "alignment_url": "gospel-it-lectio-alignment.json",
         "original_text_url": "gospel-it-lectio-original.txt"
@@ -75,12 +75,12 @@
     "fr": {
       "gospel": {
         "url": "gospel-fr.mp3",
-        "size": 2066851,
-        "duration": 129
+        "size": 2059327,
+        "duration": 128
       },
       "lectio": {
         "url": "gospel-fr-lectio.mp3",
-        "size": 2012516,
+        "size": 2016278,
         "duration": 125,
         "alignment_url": "gospel-fr-lectio-alignment.json",
         "original_text_url": "gospel-fr-lectio-original.txt"
@@ -89,12 +89,12 @@
     "pt": {
       "gospel": {
         "url": "gospel-pt.mp3",
-        "size": 1866230,
-        "duration": 116
+        "size": 1852856,
+        "duration": 115
       },
       "lectio": {
         "url": "gospel-pt-lectio.mp3",
-        "size": 1813150,
+        "size": 1812732,
         "duration": 113,
         "alignment_url": "gospel-pt-lectio-alignment.json",
         "original_text_url": "gospel-pt-lectio-original.txt"
